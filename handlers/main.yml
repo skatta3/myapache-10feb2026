@@ -1,0 +1,4 @@
+---
+# handlers file for myapache-10feb2026
+- name: restart apache
+  service: name=apache2 state=restarted

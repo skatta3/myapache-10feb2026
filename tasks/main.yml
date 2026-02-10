@@ -1,0 +1,7 @@
+---
+# tasks file for myapache-10feb2026
+- name: Install apache Package
+  apt: name={{package_name}} state=latest
+  notify:
+  - restart apache
+
